@@ -33,9 +33,9 @@ Editor que monta o currículo no navegador, com cores, fontes e layouts à escol
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/viegas1409/chaveiro-jf-futurista"><img src="assets/chaveiro.jpg" alt="Landing page do Chaveiro JF 24 Horas" width="100%"></a>
+<a href="https://chaveiro-jf-futurista.vercel.app"><img src="assets/chaveiro.jpg" alt="Landing page do Chaveiro JF 24 Horas" width="100%"></a>
 <h3><a href="https://github.com/viegas1409/chaveiro-jf-futurista">Chaveiro JF 24 Horas</a></h3>
-Landing page com partículas animadas e botões diretos para ligação e WhatsApp.<br><br>
+Landing page com partículas animadas e botões diretos para ligação e WhatsApp. <a href="https://chaveiro-jf-futurista.vercel.app">Ver o site</a><br><br>
 <code>JavaScript</code> <code>Canvas</code> <code>CSS</code>
 </td>
 <td width="50%" valign="top">
