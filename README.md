@@ -3,7 +3,7 @@
 Sou sócio da **[JG Tech](https://jgtech.pages.dev)**, onde desenvolvo sistemas web, aplicativos e automações. Estou na reta final de **Análise e Desenvolvimento de Sistemas** e meu próximo passo é a **engenharia de IA**.
 
 <p>
-  <a href="https://www.linkedin.com/in/gabriel-alessandro-16082b144"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/gabriel-viegas-16082b144"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://wa.me/5511959347810"><img src="https://img.shields.io/badge/WhatsApp-6D28D9?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
   <a href="https://www.instagram.com/viegasgabriel_/"><img src="https://img.shields.io/badge/Instagram-6D28D9?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
@@ -63,4 +63,4 @@ Painel de gestão para barbearias. O código é privado, mas mostro o projeto em
 
 ## Vamos conversar
 
-Quer ver um projeto por dentro ou tirar uma ideia do papel? Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/gabriel-alessandro-16082b144) ou pelo [WhatsApp](https://wa.me/5511959347810).
+Quer ver um projeto por dentro ou tirar uma ideia do papel? Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/gabriel-viegas-16082b144) ou pelo [WhatsApp](https://wa.me/5511959347810).
