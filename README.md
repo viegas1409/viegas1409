@@ -16,13 +16,35 @@ Sou sócio da **[JG Tech](https://jgtech.pages.dev)**, onde desenvolvo sistemas 
 App para afiliados. Robôs buscam promoções na Shopee e no Mercado Livre, escolhem as melhores e deixam a arte e o texto prontos para enviar no WhatsApp.
 `JavaScript` `Cloudflare Workers` `KV` `PWA` `GraphQL`
 
-| Projeto | O que faz | Feito com |
-|---|---|---|
-| **[Monitoring SaaS](https://github.com/viegas1409/monitoring-saas)** | Painel que acompanha sites de clientes, registra erros e envia alertas e relatórios | Python, Flask, SQLite, Kotlin |
-| **[Criador de Currículo](https://github.com/viegas1409/Viegas-curriculo)** · [abrir](https://criadocurriculo.netlify.app/) | Monta currículos no navegador, com cores, fontes e layouts à escolha | HTML, CSS, JavaScript |
-| **[Chaveiro JF 24h](https://github.com/viegas1409/chaveiro-jf-futurista)** | Landing page animada para um serviço de chaveiro 24 horas | HTML, CSS, JavaScript |
-| **Admin Barbearia** (privado) | Painel de gestão para barbearias | PHP, Laravel |
-| **BS Hub** (privado) | Gestão de projetos, chamados e atualizações | TypeScript |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/viegas1409/monitoring-saas"><img src="assets/monitoring.jpg" alt="Painel do Monitoring SaaS com acessos, erros e clientes" width="100%"></a>
+<h3><a href="https://github.com/viegas1409/monitoring-saas">Monitoring SaaS</a></h3>
+Painel que acompanha os sites dos clientes, registra erros, avisa no WhatsApp e gera relatório semanal.<br><br>
+<code>Python</code> <code>Flask</code> <code>SQLite</code> <code>Kotlin</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://criadocurriculo.netlify.app/"><img src="assets/curriculo.jpg" alt="Editor do Criador de Currículo" width="100%"></a>
+<h3><a href="https://github.com/viegas1409/Viegas-curriculo">Criador de Currículo</a></h3>
+Editor que monta o currículo no navegador, com cores, fontes e layouts à escolha. <a href="https://criadocurriculo.netlify.app/">Testar agora</a><br><br>
+<code>JavaScript</code> <code>HTML</code> <code>CSS</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/viegas1409/chaveiro-jf-futurista"><img src="assets/chaveiro.jpg" alt="Landing page do Chaveiro JF 24 Horas" width="100%"></a>
+<h3><a href="https://github.com/viegas1409/chaveiro-jf-futurista">Chaveiro JF 24 Horas</a></h3>
+Landing page com partículas animadas e botões diretos para ligação e WhatsApp.<br><br>
+<code>JavaScript</code> <code>Canvas</code> <code>CSS</code>
+</td>
+<td width="50%" valign="top">
+<h3>Admin Barbearia</h3>
+Painel de gestão para barbearias. O código é privado, mas mostro o projeto em uma conversa.<br><br>
+<code>PHP</code> <code>Laravel</code>
+</td>
+</tr>
+</table>
 
 ## Tecnologias
 
@@ -39,4 +61,6 @@ App para afiliados. Robôs buscam promoções na Shopee e no Mercado Livre, esco
   <img src="https://img.shields.io/badge/Git-1B1A33?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
 </p>
 
-Tem um projeto em mente? [Me chama no WhatsApp](https://wa.me/5511959347810).
+## Vamos conversar
+
+Quer ver um projeto por dentro ou tirar uma ideia do papel? Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/gabriel-alessandro-16082b144) ou pelo [WhatsApp](https://wa.me/5511959347810).
