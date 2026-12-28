@@ -10,10 +10,10 @@ Sou sócio da **[JG Tech](https://jgtech.pages.dev)**, onde desenvolvo sistemas 
 
 ## Projetos em destaque
 
-<a href="https://github.com/viegas1409/gerador-ofertas"><img src="https://raw.githubusercontent.com/viegas1409/gerador-ofertas/main/docs/telas.png" alt="Telas do Gerador de Ofertas: fila, robôs e resultados" width="100%"></a>
+<img src="assets/gerador.png" alt="Telas do Gerador de Ofertas: fila, robôs e resultados" width="100%">
 
-### [Gerador de Ofertas](https://github.com/viegas1409/gerador-ofertas)
-App para afiliados. Robôs buscam promoções na Shopee e no Mercado Livre, escolhem as melhores e deixam a arte e o texto prontos para enviar no WhatsApp.
+### Gerador de Ofertas
+App para afiliados. Robôs buscam promoções na Shopee e no Mercado Livre, escolhem as melhores e deixam a arte e o texto prontos para enviar no WhatsApp. O código é privado, mas mostro o projeto em uma conversa.
 `JavaScript` `Cloudflare Workers` `KV` `PWA` `GraphQL`
 
 <table>
