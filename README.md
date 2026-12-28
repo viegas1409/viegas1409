@@ -33,10 +33,10 @@ Editor que monta o currículo no navegador, com cores, fontes e layouts à escol
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://chaveiro-jf-futurista.vercel.app"><img src="assets/chaveiro.jpg" alt="Landing page do Chaveiro JF 24 Horas" width="100%"></a>
-<h3><a href="https://github.com/viegas1409/chaveiro-jf-futurista">Chaveiro JF 24 Horas</a></h3>
-Landing page com partículas animadas e botões diretos para ligação e WhatsApp. <a href="https://chaveiro-jf-futurista.vercel.app">Ver o site</a><br><br>
-<code>JavaScript</code> <code>Canvas</code> <code>CSS</code>
+<img src="assets/connecthub.jpg" alt="Painel do ConnectHub no computador e no celular, com o caminho das mensagens" width="100%">
+<h3>ConnectHub</h3>
+Painel que liga canais, apps e IAs para enviar mensagens em grupos de WhatsApp e Telegram. O código é privado, mas mostro o projeto em uma conversa.<br><br>
+<code>JavaScript</code> <code>Cloudflare Workers</code> <code>SQLite</code> <code>MCP</code>
 </td>
 <td width="50%" valign="top">
 <h3>Admin Barbearia</h3>
